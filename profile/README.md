@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://dsh-ai.org"><img src="https://dsh-ai.org/logo.svg" width="80" alt="DeepSeek Harness Plugin Org"></a>
+  <a href="https://dsh-ai.org"><img src="https://raw.githubusercontent.com/dsh-ai-org/top-dsh-plugins/main/assets/hero.png" width="600" alt="DeepSeek Harness Plugin Org — dsh-ai.org"></a>
 </p>
 
 <h1 align="center">DeepSeek Harness Plugin Org</h1>
